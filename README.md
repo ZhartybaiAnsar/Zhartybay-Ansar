@@ -4,25 +4,9 @@
 
 **Зерттеу сұрағы:** Ауа температурасы мен электр энергиясын тұтыну қалай байланысты?
 
-FINER бағалауы: `docs/question.md`. Дерек көзі: `docs/source.md`. Нәтижелер: `docs/results.md`. Бонус: `docs/bonus.md`.
+FINER бағалауы: `docs/question.md`. Дерек көзі: `docs/source.md`. Нәтижелер: `docs/results.md`. 
 
-## Ортаны іске қосу
 
-```bash
-uv sync
-uv run jupyter lab          # notebooks/01_numpy.ipynb
-uv run marimo edit notebooks/01_numpy_marimo.py
-```
-
-## Құрылым
-
-```
-data/raw/    # шикі деректер (Git-ке қосылмайды)
-data/clean/  # тазартылған деректер
-notebooks/   # 01_numpy.ipynb, 01_numpy_marimo.py
-figures/     # hist_consumption.png
-docs/        # question.md, source.md, results.md, bonus.md
-```
 
 ## NumPy 2 нәтижелері (N = 1 000 000, seed = 42)
 
