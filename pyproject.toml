@@ -1,0 +1,14 @@
+[project]
+name = "energykz"
+version = "0.1.0"
+description = "EnergyKZ – электр энергиясын тұтыну (Зертханалық жұмыс 1, 7-нұсқа)"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "numpy",
+    "pandas",
+    "polars",
+    "jupyterlab",
+    "marimo",
+    "ruff",
+]
